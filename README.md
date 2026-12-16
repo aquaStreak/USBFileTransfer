@@ -33,3 +33,6 @@ High-speed, offline Android-to-Android file transfer app using raw **TCP sockets
 
 ## AI Usage Disclaimer
 As a new developer, I used AI tools to assist with writing code, debugging, and generating the app icon for this project. Every feature has been built, tested, and verified on real Android hardware. Feedback, suggestions, and contributions are always welcome!
+
+## About This Project
+I originally built this app for my own personal use, put in the effort to make it work reliably and look presentable, and decided to share it here in case others find it useful too. I plan to keep improving it and adding new features based on my own day-to-day experience as well as requests from anyone using it—feel free to open an issue or suggest ideas!
