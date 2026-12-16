@@ -30,3 +30,6 @@ High-speed, offline Android-to-Android file transfer app using raw **TCP sockets
 - Foreground service with persistent notification progress bar for background/screen-off transfers
 - Transfer history log
 - Optional checksum verification
+
+## AI Usage Disclaimer
+As a new developer, I used AI tools to assist with writing code, debugging, and generating the app icon for this project. Every feature has been built, tested, and verified on real Android hardware. Feedback, suggestions, and contributions are always welcome!
